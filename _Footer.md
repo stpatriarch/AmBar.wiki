@@ -1,0 +1,1 @@
+Այս դոկումենտացիան կազմված է [Wi&Dc's](https://github.com/stpatriarch/decmans/blob/main/declarations/docs/wiki_and_docs.md) դեկլարացիայի համաձայն
