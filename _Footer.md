@@ -1,1 +1,1 @@
-Այս դոկումենտացիան կազմված է [WeDocs](https://github.com/stpatriarch/decmans/blob/main/declarations/docs/wiki_and_docs.md) դեկլարացիայի համաձայն։
+Այս դոկումենտացիան կազմված է [WeDocs](https://github.com/stpatriarch/decmans/blob/main/declarations/docs/wedocs/about.txt) դեկլարացիայի համաձայն։
